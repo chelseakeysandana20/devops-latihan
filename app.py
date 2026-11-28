@@ -10,7 +10,7 @@ def get_db_connection():
 
 @app.route("/")
 def home():
-    return jsonify({"message": "Halo! Aplikasi berjalan di dalam Docker."})
+    return jsonify({"message": "Halo! Versi 2.0 otomatis terdeploy via Watchtower!"})
 
 @app.route("/health")
 def health():
